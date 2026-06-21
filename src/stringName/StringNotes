@@ -1,0 +1,17 @@
+Package used : java.lang.String
+Defination : String is the class used to store and Manipulate text(a sequence of character)
+
+Declaration : 
+//using string literal
+String name="Abhishek Singh";
+//using new Keyword
+String name1= new String("Abhishek Singh");
+
+String Method used:
+1.Length and Basic info
+String s="Hello World";
+s.length();
+s.isEmpty();
+s.isBlank();
+
+
